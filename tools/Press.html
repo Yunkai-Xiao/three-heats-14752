@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>三炉成器 · 印版</title>
+<style>body{margin:32px;background:#1c202a;color:#ffdfa6;font:16px/1.6 sans-serif}figure{margin:20px 0}canvas{display:block;max-width:100%;height:auto}</style>
+<h1>印版</h1>
+<p>选择同目录工程 prints 下生成的 SVG，逐项保存同名 PNG。图像尺寸沿用原稿。仅选择本工程原稿。</p>
+<input type="file" multiple accept=".svg"><output></output><main></main>
+<script>
+const input=document.querySelector('input'),out=document.querySelector('output'),main=document.querySelector('main')
+input.onchange=async()=>{
+    main.replaceChildren()
+    out.textContent=''
+    for(const file of input.files){
+        const name=file.name.replace(/\.svg$/i,'.png')
+        const pic=new Image(),url=URL.createObjectURL(file)
+        pic.src=url
+        await pic.decode()
+        const figure=document.createElement('figure')
+        const c=document.createElement('canvas')
+        c.width=pic.naturalWidth;c.height=pic.naturalHeight
+        c.getContext('2d').drawImage(pic,0,0)
+        URL.revokeObjectURL(url)
+        const a=document.createElement('a')
+        a.href=c.toDataURL('image/png');a.textContent='保存 '+name+'   '+c.width+' × '+c.height
+        a.download=name
+        figure.append(a,c);main.append(figure)
+    }
+    out.textContent='共 '+main.children.length+' 项'
+}
+</script></html>
