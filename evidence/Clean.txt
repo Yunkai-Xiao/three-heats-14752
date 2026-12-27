@@ -1,0 +1,46 @@
+Three Heats | Win64 | UE 5.9.0 CL 61469031 | MSVC 14.44.35226
+Clean copy in a different directory with spaces. No project Binaries, Intermediate or Saved imported.
+Same machine and installed engine. Shared engine caches may be warm.
+
+powershell.exe -NoProfile -File .\tools\Run.ps1 -Action All
+Selected console lines
+ThreeHeats | UE 5.9.0 CL 61469031 | starter | All
+Result: Succeeded
+FORGE STARTER PASS
+FORGE GALLERY PASS
+FORGE GALLERY PASS
+FORGE pixels 1024x768 count=1 unique=1 min-colors=2707 min-text=223 PASS
+FORGE pixels 1280x720 count=1 unique=1 min-colors=3224 min-text=338 PASS
+ThreeHeats | UE 5.9.0 CL 61469031 | reference | All
+Result: Succeeded
+FORGE CMHHWM plates=6 burns=0 bad_temp=0 draws=18 PASS training
+FORGE TEST PASS
+gold routes=51/112/37/56 PASS optional gold seal via public moves on 256 seeds
+4096 lines: delivered=114 shutdown=1477 short=2505 peak=7 PASS fixed-line enumeration
+checks=18027 failures=0
+FORGE INPUT PASS
+FORGE controller actions=84 final-plates=6 stamps=3
+FORGE POINT width=1024 height=768 checks=93 failures=0
+FORGE GALLERY PASS
+FORGE POINT width=1280 height=720 checks=93 failures=0
+FORGE GALLERY PASS
+FORGE pixels 1024x768 count=20 unique=20 min-colors=258 min-text=162 PASS
+FORGE pixels 1280x720 count=20 unique=20 min-colors=326 min-text=265 PASS
+ThreeHeats All OK
+Process exit 0
+
+Compared to the development copy after the positive run
+42 of 42 PNG files identical across two sizes and both projects
+10 of 10 TXT files and 3 of 3 CSV files from this All run identical
+
+python .\tools\Independent.py
+PASS trace=48 lines=4096 peak=7
+PASS shipped=114 short=2505 shutdown=1477
+
+Separate checks in the development copy
+Test -NegativeControl      checks=18027 failures=1    runner exit 2
+Test after fault          checks=18027 failures=0    runner exit 0
+Sound                     FORGE mixer bytes=6062124 nonzero-samples=32597 PASS
+python .\tools\Independent.py .\evidence
+PASS trace=48 lines=4096 peak=7
+PASS shipped=114 short=2505 shutdown=1477

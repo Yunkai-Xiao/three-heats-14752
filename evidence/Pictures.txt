@@ -1,0 +1,2 @@
+FORGE pixels 1024x768 count=20 unique=20 min-colors=258 min-text=162 PASS
+FORGE pixels 1280x720 count=20 unique=20 min-colors=326 min-text=265 PASS

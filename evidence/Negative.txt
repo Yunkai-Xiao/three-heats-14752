@@ -1,0 +1,10 @@
+FAIL five-state oracle
+CMHHWM plates=6 burns=0 bad_temp=0 draws=18 FAIL training
+CMHWHM plates=3 burns=0 bad_temp=3 draws=18 PASS training
+CCMHHW plates=0 burns=2 bad_temp=4 draws=12 PASS training
+PASS construction, substitution, undo, commitment and history
+PASS temperature boundaries, clamp, shutdown priority and retry
+PASS 256 seeded orders, repeatability and legal solutions
+gold routes=51/112/37/56 PASS optional gold seal via public moves on 256 seeds
+4096 lines: delivered=114 shutdown=1477 short=2505 peak=7 PASS fixed-line enumeration
+checks=18027 failures=1

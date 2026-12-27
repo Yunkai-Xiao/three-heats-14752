@@ -1,0 +1,22 @@
+FORGE POINT width=1280 height=720 checks=93 failures=0
+FORGE PHOTO Title night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Plan night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Choose night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Upgrade night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Cold night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Locked night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Strike night=1 played=3 plates=1 damage=0 ok=1
+FORGE PHOTO Carry night=1 played=6 plates=2 damage=0 ok=1
+FORGE PHOTO LastNight night=3 played=0 plates=4 damage=0 ok=1
+FORGE PHOTO Delivery night=3 played=6 plates=6 damage=0 ok=1
+FORGE PHOTO Journal night=3 played=6 plates=6 damage=0 ok=1
+FORGE PHOTO Practice night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Short night=3 played=6 plates=3 damage=0 ok=1
+FORGE PHOTO Damage night=2 played=6 plates=0 damage=2 ok=1
+FORGE PHOTO Handbook night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Pause night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Offer night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Seal night=1 played=0 plates=0 damage=0 ok=1
+FORGE PHOTO Perfect night=3 played=6 plates=6 damage=0 ok=1
+FORGE PHOTO Receipt night=3 played=6 plates=6 damage=0 ok=1
+FORGE GALLERY PASS
